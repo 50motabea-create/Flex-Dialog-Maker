@@ -1,2 +1,22 @@
-# Flex-Dialog-Maker
-Professional pop-up window maker for apps 
+# Flex Dialog Maker
+
+تطبيق أندرويد لتصميم وتخصيص نوافذ الحوار الاحترافية وتصديرها مباشرة كملف `classes.dex` جاهز مع ملف الاستدعاء `flex.txt` وملفات `assets`.
+
+## التحميل
+[اضغط هنا لتحميل أحدث إصدار (APK)](https://github.com/50motabea-create/Flex-Dialog-Maker/releases/latest)
+
+## أبرز المميزات
+- واجهة زجاجية حديثة تدعم الوضعين الفاتح والداكن مع 12 ثيم.
+- معاينة فورية واختبار كنافذة حقيقية بـ 3 حركات ظهور (`تكبير / تلاشي / صعود`).
+- 10 أنماط حوارات مع عجلة ألوان كاملة.
+- دعم استيراد أي صورة من المعرض وأي خط `.ttf` مخصص.
+- تصدير كود Smali بصيغة `invoke-static/range` ليعمل مع أي تطبيق.
+
+## ملاحظة تقنية
+قد تظهر تحذيرات تخمينية (`HEUR / Dropper`) في بعض برامج الفحص بسبب طبيعة عمل التطبيق الذي يبني ويحفظ ملف `classes.dex` مستقلاً على ذاكرة الهاتف.
+
+## المطور
+**فليكس الكينج (islam.el.king)**
+- يوتيوب: [YouTube @flex_el_king](https://www.youtube.com/@flex_el_king)
+- تليجرام: [t.me/TeX4F](https://t.me/TeX4F)
+- للتواصل: [@H8999bot](https://t.me/H8999bot)
